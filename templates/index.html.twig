@@ -1,1 +1,28 @@
-<h1>Bonjour tony</h1>
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil{% endblock %}
+
+{% block body %}
+
+    <h1 class="text-center">TONY BARRY</h1>
+
+    <div class="profil">
+        <p>Nom : Barry</p>
+        <p>Prénom : Tony</p>
+        <p>Groupe TP : B1</p>
+        <p>Âge : 18 ans</p>
+        <p>Classe : BUT 1</p>
+    </div>
+
+    
+    <div class="container text-center mt-5">
+        <h2>Pour en savoir plus</h2>
+        <p>photos</p>
+
+        <a href="{{ path('app_ensavoirplus') }}" class="btn btn-success">
+            En savoir plus
+        </a>
+    </div>
+
+{% endblock %}

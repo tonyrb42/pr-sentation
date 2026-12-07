@@ -1,3 +1,109 @@
+
+/* ============================= */
+/* ARRIÈRE-PLAN */
+/* ============================= */
+
 body {
-    background-color: skyblue;
+    background-color: #E8F0E8;
+
+    background-image:
+        url("/images/feuilles.png"),
+        url("/images/feuilles.png"),
+        url("/images/feuilles.png");
+
+    background-repeat: no-repeat, no-repeat, no-repeat;
+
+    background-position:
+        left bottom,
+        center bottom,
+        right bottom;
+
+    background-size:
+        45% auto,
+        45% auto,
+        45% auto;
+
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+/* ============================= */
+/* TITRE PRINCIPAL */
+/* ============================= */
+
+h1 {
+    color: #245C3A;
+    font-size: 45px;
+    font-weight: bold;
+    margin-top: 40px;
+    text-align: center;
+}
+
+
+/* ============================= */
+/* INFORMATIONS PERSONNELLES */
+/* ============================= */
+
+.profil {
+    margin-left: 12%;
+    margin-top: 50px;
+    position: relative;
+    z-index: 1;
+}
+
+.profil p {
+    color: #245C3A;
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+
+/* ============================= */
+/* CONTAINER EN SAVOIR PLUS */
+/* ============================= */
+
+.container {
+    position: relative;
+    z-index: 1;
+    margin-top: 50px;
+    padding: 30px;
+}
+
+.container h2 {
+    color: #245C3A;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.container p {
+    color: #245C3A;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+
+/* ============================= */
+/* BOUTON EN SAVOIR PLUS */
+/* ============================= */
+
+.btn-success {
+    background-color: #245C3A;
+    border-color: #245C3A;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-success:hover {
+    background-color: #397B50;
+    border-color: #397B50;
+    color: white;
+    transform: scale(1.05);
 }

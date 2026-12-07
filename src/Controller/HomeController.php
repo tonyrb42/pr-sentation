@@ -13,4 +13,16 @@ class HomeController extends AbstractController
     {
         return $this->render('index.html.twig');
     }
+
+    #[Route('/ensavoirplus', name: 'app_ensavoirplus')]
+    public function apropos(): Response
+    {
+        return $this->render('ensavoirplus.html.twig');
+    }
+
+
+
+
+
+
 }
