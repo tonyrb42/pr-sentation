@@ -20,6 +20,14 @@ class HomeController extends AbstractController
         return $this->render('ensavoirplus.html.twig');
     }
 
+    #[Route('/cv', name: 'app_cv')]
+    public function cv(): Response
+    {
+        return $this->render('cv.html.twig');
+    }
+
+    
+
 
 
 

@@ -1,6 +1,6 @@
 
 /* ============================= */
-/* FOND GENERAL */
+/* ARRIÈRE-PLAN GÉNÉRAL */
 /* ============================= */
 
 body {
@@ -26,6 +26,16 @@ body {
     background-attachment: fixed;
     min-height: 100vh;
     margin: 0;
+}
+
+
+/* ============================= */
+/* PAGE CV SANS FEUILLES */
+/* ============================= */
+
+body:has(.page-cv) {
+    background-image: none !important;
+    background-color: #E8F0E8;
 }
 
 
@@ -116,3 +126,87 @@ h1 {
     color: white;
     transform: scale(1.05);
 }
+
+/* ============================= */
+/* PAGE CV */
+/* ============================= */
+
+.page-cv {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* TITRE */
+
+.page-cv h1 {
+    color: #245C3A;
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.page-cv h2 {
+    color: #397B50;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* SECTIONS */
+
+.cv-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    border-left: 6px solid #245C3A;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+}
+
+/* TITRES DES SECTIONS */
+
+.cv-section h3 {
+    color: #245C3A;
+    font-size: 25px;
+    border-bottom: 2px solid #E8F0E8;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+/* CONTENU */
+
+.cv-item {
+    margin-bottom: 25px;
+}
+
+.cv-item h4 {
+    color: #397B50;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.cv-item p,
+.cv-item li {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.cv-date {
+    color: #777 !important;
+    font-style: italic;
+    font-size: 14px !important;
+}
+
+/* LISTES */
+
+.cv-section ul {
+    padding-left: 25px;
+}
+
+.cv-section li {
+    margin-bottom: 8px;
+}
+
+
