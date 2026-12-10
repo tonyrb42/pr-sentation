@@ -1,46 +1,28 @@
 
 /* ============================= */
-/* ARRIÈRE-PLAN GÉNÉRAL */
+/* ARRIÈRE-PLAN */
 /* ============================= */
 
 body {
     background-color: #E8F0E8;
-
     background-image:
         url("/images/feuilles.png"),
         url("/images/feuilles.png"),
         url("/images/feuilles.png");
-
-    background-repeat: no-repeat, no-repeat, no-repeat;
-
-    background-position:
-        left bottom,
-        center bottom,
-        right bottom;
-
-    background-size:
-        45% auto,
-        45% auto,
-        45% auto;
-
+    background-repeat: no-repeat;
+    background-position: left bottom, center bottom, right bottom;
+    background-size: 45% auto;
     background-attachment: fixed;
     min-height: 100vh;
     margin: 0;
 }
 
-
-/* ============================= */
-/* PAGE CV SANS FEUILLES */
-/* ============================= */
-
 body:has(.page-cv) {
-    background-image: none !important;
-    background-color: #E8F0E8;
+    background-image: none;
 }
 
-
 /* ============================= */
-/* TITRE PRINCIPAL */
+/* TITRES */
 /* ============================= */
 
 h1 {
@@ -51,14 +33,92 @@ h1 {
     text-align: center;
 }
 
+/* ============================= */
+/* NAVIGATION */
+/* ============================= */
+
+header {
+    background-color: #245C3A;
+    padding: 12px 5%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .navbar-brand {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header .nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+header .nav-link:hover {
+    background-color: #397B50;
+    color: white;
+}
 
 /* ============================= */
-/* INFORMATIONS PERSONNELLES */
+/* BOUTONS */
+/* ============================= */
+
+.btn-success,
+.btn-en-savoir-plus {
+    display: inline-block;
+    background: #245C3A;
+    border: 2px solid #245C3A;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-success:hover,
+.btn-en-savoir-plus:hover {
+    background: #397B50;
+    border-color: #397B50;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn-en-savoir-plus {
+    margin-top: 25px;
+    padding: 14px 35px;
+    font-size: 18px;
+    border-radius: 30px;
+}
+
+/* ============================= */
+/* PROFIL */
 /* ============================= */
 
 .profil {
-    margin-left: 12%;
-    margin-top: 50px;
+    margin: 50px 0 0 12%;
     position: relative;
     z-index: 1;
 }
@@ -66,30 +126,11 @@ h1 {
 .profil p {
     color: #245C3A;
     font-size: 28px;
-    font-weight: 500;
     margin-bottom: 25px;
 }
 
-
 /* ============================= */
-/* CONTAINER EN SAVOIR PLUS */
-/* ============================= */
-
-.container {
-    position: relative;
-    z-index: 1;
-    margin-top: 50px;
-    padding: 30px;
-}
-.navbar .container {
-    margin-top: 0;
-    padding-top: 0;
-    padding-bottom: 0;
-}
-
-
-/* ============================= */
-/* PHOTOS DE LA PAGE ENSAVOIRPLUS */
+/* PHOTOS */
 /* ============================= */
 
 .photos {
@@ -109,31 +150,25 @@ h1 {
     box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
 
-
 /* ============================= */
-/* BOUTON */
+/* CONTAINERS */
 /* ============================= */
 
-.btn-success {
-    background-color: #245C3A;
-    border-color: #245C3A;
-    color: white;
-    padding: 12px 30px;
-    border-radius: 25px;
-    font-size: 18px;
-    font-weight: bold;
-    transition: 0.3s;
+.container {
+    position: relative;
+    z-index: 1;
+    margin-top: 50px;
+    padding: 30px;
 }
 
-.btn-success:hover {
-    background-color: #397B50;
-    border-color: #397B50;
-    color: white;
-    transform: scale(1.05);
+.navbar .container {
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 0;
 }
 
 /* ============================= */
-/* PAGE CV */
+/* CV */
 /* ============================= */
 
 .page-cv {
@@ -142,34 +177,27 @@ h1 {
     padding: 20px;
 }
 
-/* TITRE */
-
 .page-cv h1 {
-    color: #245C3A;
     font-size: 42px;
-    text-align: center;
     margin-bottom: 15px;
 }
 
-.page-cv h2 {
+.page-cv h2,
+.page-portfolio h2 {
     color: #397B50;
     font-size: 24px;
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
 }
 
-/* SECTIONS */
-
 .cv-section {
-    background-color: white;
+    background: white;
     padding: 25px;
     margin-bottom: 30px;
     border-radius: 12px;
     border-left: 6px solid #245C3A;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
-
-/* TITRES DES SECTIONS */
 
 .cv-section h3 {
     color: #245C3A;
@@ -179,8 +207,6 @@ h1 {
     margin-bottom: 20px;
 }
 
-/* CONTENU */
-
 .cv-item {
     margin-bottom: 25px;
 }
@@ -188,7 +214,6 @@ h1 {
 .cv-item h4 {
     color: #397B50;
     font-size: 19px;
-    margin-bottom: 8px;
 }
 
 .cv-item p,
@@ -204,8 +229,6 @@ h1 {
     font-size: 14px !important;
 }
 
-/* LISTES */
-
 .cv-section ul {
     padding-left: 25px;
 }
@@ -213,40 +236,9 @@ h1 {
 .cv-section li {
     margin-bottom: 8px;
 }
-@media print {
-    .navbar,
-    .no-print {
-        display: none !important;
-    }
 
-    body {
-        background: white !important;
-    }
-
-    .page-cv {
-        margin: 0;
-        max-width: 100%;
-        padding: 0;
-    }
-
-    .page-cv h1 {
-        margin-top: 0;
-    }
-
-    .cv-section {
-        box-shadow: none;
-        break-inside: avoid;
-    }
-        body {
-        min-height: auto !important;
-    }
-
-    .page-cv {
-        zoom: 0.8;
-    }
-}
 /* ============================= */
-/* PAGE PORTFOLIO */
+/* PORTFOLIO */
 /* ============================= */
 
 .page-portfolio {
@@ -257,22 +249,15 @@ h1 {
     z-index: 1;
 }
 
-.page-portfolio h2 {
-    color: #397B50;
-    font-size: 24px;
-    text-align: center;
-    margin-bottom: 30px;
-}
-
 .tableau-portfolio {
-    background-color: white;
+    background: white;
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
 .tableau-portfolio thead th {
-    background-color: #245C3A;
+    background: #245C3A;
     color: white;
     padding: 14px;
 }
@@ -284,6 +269,39 @@ h1 {
 }
 
 .tableau-portfolio tbody tr:hover td {
-    background-color: #E8F0E8;
+    background: #E8F0E8;
 }
 
+/* ============================= */
+/* IMPRESSION DU CV */
+/* ============================= */
+
+@media print {
+    .navbar,
+    .no-print,
+    header,
+    footer {
+        display: none !important;
+    }
+
+    body {
+        background: white !important;
+        min-height: auto;
+    }
+
+    .page-cv {
+        margin: 0;
+        max-width: 100%;
+        padding: 0;
+        zoom: 0.8;
+    }
+
+    .page-cv h1 {
+        margin-top: 0;
+    }
+
+    .cv-section {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+}

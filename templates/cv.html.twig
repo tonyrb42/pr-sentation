@@ -1,112 +1,143 @@
+
 {% extends 'base.html.twig' %}
 
 {% block title %}CV{% endblock %}
 
 {% block body %}
 
-<div class="page-cv">
+    <section class="page-cv">
 
-    <h1>Mon CV</h1>
+        <h1>TONY BARRY</h1>
+        <h2>Mon CV</h2>
 
-    <h2>Poste de rêve : Expert en cybersécurité</h2>
-    {% if mode|default('page') != 'word' %}
+        <section class="cv-section">
+            <h3>Objectif professionnel</h3>
+            <p><strong>Poste recherché :</strong> Expert en cybersécurité</p>
+        </section>
 
-    <section class="cv-section no-print">
+        {% if mode|default('page') != 'word' %}
+            <section class="cv-section">
 
-        {% if nom %}
+                {% if nom %}
 
-            <h3>Merci {{ nom }} !</h3>
-            <div class="text-center">
-                <button type="button" class="btn btn-success m-2" onclick="window.print()">PDF</button>
-                <a href="{{ path('app_cv_word') }}" class="btn btn-success m-2">Word</a>
-            </div>
+                    <h3>Merci {{ nom }} !</h3>
 
-        {% else %}
+                    <button type="button" class="btn-success" onclick="window.print()">PDF</button>
+                    <a href="{{ path('app_cv_word') }}" class="btn-success">Word</a>
 
-            <h3>Télécharger mon CV</h3>
+                {% else %}
 
-            {% if erreur %}
-                <div class="alert alert-danger">{{ erreur }}</div>
-            {% endif %}
+                    <h3>Télécharger mon CV</h3>
 
-            <form method="post" action="{{ path('app_cv') }}" class="row g-2">
-                <div class="col-md-5">
-                    <input type="text" name="nom" class="form-control" placeholder="Nom" required>
-                </div>
-                <div class="col-md-5">
-                    <input type="email" name="email" class="form-control" placeholder="Email" required>
-                </div>
-                <div class="col-md-2">
-                    <button type="submit" class="btn btn-success w-100">OK</button>
-                </div>
-            </form>
+                    {% if erreur %}
+                        <p><strong>{{ erreur }}</strong></p>
+                    {% endif %}
 
+                    <form method="post" action="{{ path('app_cv') }}">
+                        <p>
+                            <label for="nom">Votre nom</label>
+                            <input type="text" id="nom" name="nom" required>
+                        </p>
+
+                        <p>
+                            <label for="email">Votre e-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </p>
+
+                        <button type="submit" class="btn-success">Valider</button>
+                    </form>
+
+                {% endif %}
+
+            </section>
         {% endif %}
 
+        <section class="cv-section">
+            <h3>Formations</h3>
+
+            <table>
+                <tr>
+                    <th>Formation</th>
+                    <th>Année</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>BUT Informatique - Première année</td>
+                    <td>2026 - En cours</td>
+                    <td>Programmation, algorithmique et bases de données.</td>
+                </tr>
+                <tr>
+                    <td>Baccalauréat STI2D</td>
+                    <td>2026</td>
+                    <td>Lycée Georges Brassens</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="cv-section">
+            <h3>Expériences professionnelles</h3>
+
+            <table>
+                <tr>
+                    <th>Expérience</th>
+                    <th>Année</th>
+                    <th>Lieu / Description</th>
+                </tr>
+                <tr>
+                    <td>Stage chez BNP Paribas</td>
+                    <td>2023, 2024, 2025</td>
+                    <td>Villeurbanne</td>
+                </tr>
+                <tr>
+                    <td>Stage en plomberie chauffagiste</td>
+                    <td>2023, 2024, 2025</td>
+                    <td>Plomberie et chauffage</td>
+                </tr>
+                <tr>
+                    <td>Job d'été : maraîcher</td>
+                    <td>2023, 2024, 2025</td>
+                    <td>Travail agricole</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="cv-section">
+            <h3>Compétences informatiques</h3>
+
+            <table>
+                <tr>
+                    <th>Domaine</th>
+                    <th>Compétences</th>
+                </tr>
+                <tr>
+                    <td>Programmation</td>
+                    <td>Python et C</td>
+                </tr>
+                <tr>
+                    <td>Développement web</td>
+                    <td>HTML et CSS</td>
+                </tr>
+                <tr>
+                    <td>Algorithmique</td>
+                    <td>Bases en algorithmique</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="cv-section">
+            <h3>Qualités personnelles</h3>
+
+            <table>
+                <tr>
+                    <th>Qualités</th>
+                </tr>
+                <tr><td>Esprit d'équipe</td></tr>
+                <tr><td>Curiosité</td></tr>
+                <tr><td>Autonomie</td></tr>
+                <tr><td>Motivation</td></tr>
+            </table>
+        </section>
+
     </section>
-
-{% endif %}
-    {# ===== CONTENU DU CV ===== #}
-
-    <section class="cv-section">
-
-        <h3>Formations</h3>
-
-        <div class="cv-item">
-            <h4>BUT Informatique - Première année</h4>
-            <p class="cv-date">2026 - En cours</p>
-            <p>Formation en informatique, programmation, algorithmique et bases de données.</p>
-        </div>
-
-        <div class="cv-item">
-            <h4>Baccalauréat STI2D</h4>
-            <p class="cv-date">2026</p>
-            <p>Lycée Georges Brassens</p>
-        </div>
-
-    </section>
-
-    <section class="cv-section">
-
-        <h3>Expériences professionnelles</h3>
-
-        <div class="cv-item">
-            <h4>Stages et job d’été</h4>
-            <p class="cv-date">2023, 2024, 2025</p>
-            <ul>
-                <li>Stage chez BNP Paribas, Villeurbanne</li>
-                <li>Stage en plomberie chauffagiste</li>
-                <li>Job d’été : maraîcher</li>
-            </ul>
-        </div>
-
-    </section>
-
-    <section class="cv-section">
-
-        <h3>Compétences</h3>
-
-        <div class="cv-item">
-            <h4>Informatique</h4>
-            <ul>
-                <li>Programmation : bases en Python et en C</li>
-                <li>Développement web : HTML, CSS</li>
-                <li>Algorithmique</li>
-            </ul>
-        </div>
-
-        <div class="cv-item">
-            <h4>Qualités personnelles</h4>
-            <ul>
-                <li>Esprit d’équipe</li>
-                <li>Curiosité</li>
-                <li>Autonomie</li>
-                <li>Motivation</li>
-            </ul>
-        </div>
-
-    </section>
-
-</div>
 
 {% endblock %}

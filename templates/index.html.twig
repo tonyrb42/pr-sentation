@@ -5,22 +5,26 @@
 
 {% block body %}
 
-    <h1 class="text-center">TONY BARRY</h1>
+    <section>
+        <h1>TONY BARRY</h1>
 
-    <div class="profil">
-        <p>Nom : Barry</p>
-        <p>Prénom : Tony</p>
-        <p>Groupe TP : B1</p>
-        <p>Âge : 18 ans</p>
-        <p>Classe : BUT 1</p>
-    </div>
+        <h2>Présentation</h2>
 
-    <div class="container text-center mt-5 pt-5">
-        <h2 class="mb-4">Pour en savoir plus</h2>
+        <h2>Mes informations</h2>
 
-        <a href="{{ path('app_ensavoirplus') }}" class="btn btn-success mt-3">
+        <p><strong>Nom :</strong> Barry</p>
+        <p><strong>Prénom :</strong> Tony</p>
+        <p><strong>Âge :</strong> 18 ans</p>
+        <p><strong>Classe :</strong> BUT 1</p>
+        <p><strong>Groupe TP :</strong> B1</p>
+
+        <h2>Pour en savoir plus</h2>
+
+        <p>Découvrez mes passions et loisirs.</p>
+
+        <a href="{{ path('app_ensavoirplus') }}" class="btn-en-savoir-plus">
             En savoir plus
         </a>
-    </div>
+    </section>
 
 {% endblock %}

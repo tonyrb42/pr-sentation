@@ -1,34 +1,21 @@
-
 {% extends 'base.html.twig' %}
 
 {% block title %}En savoir plus{% endblock %}
 
 {% block body %}
 
-    <div class="container text-center">
-
-        <h1 class="text-center"> Mes passions et loisirs </h1>
+    <section>
+        <h1>Mes passions et loisirs</h1>
 
         <div class="photos">
-
-            <img src="{{ asset('images/maurice.jpeg') }}" alt="Maurice">
-
-            <img src="{{ asset('images/asse.jpeg') }}" alt="ASSE">
-
-            <img src="{{ asset('images/espagne.jpeg') }}" alt="Espagne">
-
-            <img src="{{ asset('images/paris.jpeg') }}" alt="Paris">
-
-            <img src="{{ asset('images/foot.jpeg') }}" alt="sport">
-
-            <img src="{{ asset('images/codage.jpeg') }}" alt="programmation">
-
-            <img src="{{ asset('images/concert.jpeg') }}" alt="concert">
-
-            
-
+            <img src="{{ asset('images/maurice.jpeg') }}" alt="Souvenir de voyage à l'île Maurice">
+            <img src="{{ asset('images/asse.jpeg') }}" alt="Supporter de l'AS Saint-Étienne">
+            <img src="{{ asset('images/espagne.jpeg') }}" alt="Souvenir de voyage en Espagne">
+            <img src="{{ asset('images/paris.jpeg') }}" alt="Souvenir de visite à Paris">
+            <img src="{{ asset('images/foot.jpeg') }}" alt="Match de football">
+            <img src="{{ asset('images/codage.jpeg') }}" alt="Écran avec du code informatique">
+            <img src="{{ asset('images/concert.jpeg') }}" alt="Scène de concert">
         </div>
-
-    </div>
+    </section>
 
 {% endblock %}
