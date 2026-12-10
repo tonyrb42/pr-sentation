@@ -1,0 +1,54 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Portfolio{% endblock %}
+
+{% block body %}
+
+{# ===== TES PROJETS : modifie ou ajoute une ligne ici ===== #}
+{% set projets = [
+    { nom: 'Site CV',          description: 'Site personnel avec CV téléchargeable en PDF et Word', technos: 'Symfony, Twig, Bootstrap, CSS', niveau: 3 },
+    { nom: 'Exercices Python', description: 'Programmes réalisés en TD de BUT Informatique',         technos: 'Python',                        niveau: 2 },
+    { nom: 'Programmes en C',  description: 'Premiers programmes et algorithmes',                   technos: 'C',                             niveau: 1 },
+] %}
+
+<div class="page-portfolio">
+
+    <h1>Mon portfolio</h1>
+
+    <h2>Mes projets</h2>
+
+    <div class="table-responsive">
+
+        <table class="table tableau-portfolio">
+
+            <thead>
+                <tr>
+                    <th>Projet</th>
+                    <th>Description</th>
+                    <th>Technologies</th>
+                    <th>Niveau</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for projet in projets %}
+                    <tr>
+                        <td>{{ projet.nom }}</td>
+                        <td>{{ projet.description }}</td>
+                        <td>{{ projet.technos }}</td>
+                        <td class="niveau" title="Niveau {{ projet.niveau }} sur 5">
+                            {% for i in 1..5 %}
+                                <span class="{{ i <= projet.niveau ? 'etoile-pleine' : 'etoile-vide' }}">★</span>
+                            {% endfor %}
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+{% endblock %}

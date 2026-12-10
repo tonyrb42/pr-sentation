@@ -81,6 +81,11 @@ h1 {
     margin-top: 50px;
     padding: 30px;
 }
+.navbar .container {
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
 
 
 /* ============================= */
@@ -208,5 +213,77 @@ h1 {
 .cv-section li {
     margin-bottom: 8px;
 }
+@media print {
+    .navbar,
+    .no-print {
+        display: none !important;
+    }
 
+    body {
+        background: white !important;
+    }
+
+    .page-cv {
+        margin: 0;
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .page-cv h1 {
+        margin-top: 0;
+    }
+
+    .cv-section {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+        body {
+        min-height: auto !important;
+    }
+
+    .page-cv {
+        zoom: 0.8;
+    }
+}
+/* ============================= */
+/* PAGE PORTFOLIO */
+/* ============================= */
+
+.page-portfolio {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.page-portfolio h2 {
+    color: #397B50;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tableau-portfolio {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+}
+
+.tableau-portfolio thead th {
+    background-color: #245C3A;
+    color: white;
+    padding: 14px;
+}
+
+.tableau-portfolio td {
+    padding: 14px;
+    color: #444;
+    vertical-align: middle;
+}
+
+.tableau-portfolio tbody tr:hover td {
+    background-color: #E8F0E8;
+}
 
