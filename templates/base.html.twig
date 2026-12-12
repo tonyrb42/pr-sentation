@@ -29,8 +29,6 @@
     {% if mode|default('page') != 'word' %}
         
 <header>
-    <nav class="navbar navbar-expand-lg">
-        <a class="navbar-brand" href="{{ path('home') }}">Mon Portfolio</a>
 
         <ul class="navbar-nav">
             <li class="nav-item">
@@ -51,9 +49,13 @@
 
     {% endif %}
 
-    <main>
-        {% block body %}{% endblock %}
-    </main>
+<main>
+    {% block body %}{% endblock %}
+</main>
+
+<footer class="bandeau-legal">
+    © 2026 Tony BARRY - Tous droits réservés.
+</footer>
 
 </body>
 </html>

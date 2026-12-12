@@ -305,3 +305,27 @@ header .nav-link:hover {
         break-inside: avoid;
     }
 }
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.bandeau-legal {
+    position: relative;
+    width: 100%;
+    background-color: #245C3A;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
