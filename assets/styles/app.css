@@ -1,4 +1,3 @@
-
 /* ============================= */
 /* ARRIÈRE-PLAN */
 /* ============================= */
@@ -82,89 +81,29 @@ header .nav-link:hover {
 /* BOUTONS */
 /* ============================= */
 
-.btn-success,
-.btn-en-savoir-plus {
-    display: inline-block;
-    background: #245C3A;
-    border: 2px solid #245C3A;
-    color: white;
-    padding: 12px 30px;
-    border-radius: 25px;
-    font-size: 16px;
-    font-weight: bold;
-    text-decoration: none;
-    cursor: pointer;
+.btn-success {
+    --bs-btn-bg: #245C3A;
+    --bs-btn-border-color: #245C3A;
+    --bs-btn-hover-bg: #397B50;
+    --bs-btn-hover-border-color: #397B50;
+    --bs-btn-active-bg: #397B50;
+    --bs-btn-active-border-color: #397B50;
+    --bs-btn-font-weight: bold;
     transition: 0.3s;
 }
 
-.btn-success:hover,
-.btn-en-savoir-plus:hover {
-    background: #397B50;
-    border-color: #397B50;
-    color: white;
+.btn-success:hover {
     transform: translateY(-3px);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-}
-
-.btn-en-savoir-plus {
-    margin-top: 25px;
-    padding: 14px 35px;
-    font-size: 18px;
-    border-radius: 30px;
-}
-
-/* ============================= */
-/* PROFIL */
-/* ============================= */
-
-.profil {
-    margin: 50px 0 0 12%;
-    position: relative;
-    z-index: 1;
-}
-
-.profil p {
-    color: #245C3A;
-    font-size: 28px;
-    margin-bottom: 25px;
 }
 
 /* ============================= */
 /* PHOTOS */
 /* ============================= */
 
-.photos {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-    flex-wrap: wrap;
-    margin-top: 30px;
-}
-
 .photos img {
     width: 280px;
     height: 220px;
     object-fit: cover;
-    border-radius: 15px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-}
-
-/* ============================= */
-/* CONTAINERS */
-/* ============================= */
-
-.container {
-    position: relative;
-    z-index: 1;
-    margin-top: 50px;
-    padding: 30px;
-}
-
-.navbar .container {
-    margin-top: 0;
-    padding-top: 0;
-    padding-bottom: 0;
 }
 
 /* ============================= */
@@ -191,12 +130,7 @@ header .nav-link:hover {
 }
 
 .cv-section {
-    background: white;
-    padding: 25px;
-    margin-bottom: 30px;
-    border-radius: 12px;
     border-left: 6px solid #245C3A;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
 .cv-section h3 {
@@ -207,36 +141,6 @@ header .nav-link:hover {
     margin-bottom: 20px;
 }
 
-.cv-item {
-    margin-bottom: 25px;
-}
-
-.cv-item h4 {
-    color: #397B50;
-    font-size: 19px;
-}
-
-.cv-item p,
-.cv-item li {
-    color: #444;
-    font-size: 16px;
-    line-height: 1.6;
-}
-
-.cv-date {
-    color: #777 !important;
-    font-style: italic;
-    font-size: 14px !important;
-}
-
-.cv-section ul {
-    padding-left: 25px;
-}
-
-.cv-section li {
-    margin-bottom: 8px;
-}
-
 /* ============================= */
 /* PORTFOLIO */
 /* ============================= */
@@ -245,15 +149,10 @@ header .nav-link:hover {
     max-width: 1000px;
     margin: 40px auto;
     padding: 20px;
-    position: relative;
-    z-index: 1;
 }
 
 .tableau-portfolio {
-    background: white;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    --bs-table-hover-bg: #E8F0E8;
 }
 
 .tableau-portfolio thead th {
@@ -268,22 +167,11 @@ header .nav-link:hover {
     vertical-align: middle;
 }
 
-.tableau-portfolio tbody tr:hover td {
-    background: #E8F0E8;
-}
-
 /* ============================= */
 /* IMPRESSION DU CV */
 /* ============================= */
 
 @media print {
-    .navbar,
-    .no-print,
-    header,
-    footer {
-        display: none !important;
-    }
-
     body {
         background: white !important;
         min-height: auto;
@@ -301,13 +189,9 @@ header .nav-link:hover {
     }
 
     .cv-section {
-        box-shadow: none;
+        box-shadow: none !important;
         break-inside: avoid;
     }
-}
-html, body {
-    margin: 0;
-    min-height: 100%;
 }
 
 body {
@@ -321,8 +205,6 @@ main {
 }
 
 .bandeau-legal {
-    position: relative;
-    width: 100%;
     background-color: #245C3A;
     color: white;
     text-align: center;

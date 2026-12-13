@@ -1,4 +1,3 @@
-
 {% extends 'base.html.twig' %}
 
 {% block title %}CV{% endblock %}
@@ -10,20 +9,20 @@
         <h1>TONY BARRY</h1>
         <h2>Mon CV</h2>
 
-        <section class="cv-section">
+        <section class="cv-section bg-white p-4 mb-4 rounded-3 shadow-sm">
             <h3>Objectif professionnel</h3>
             <p><strong>Poste recherché :</strong> Expert en cybersécurité</p>
         </section>
 
         {% if mode|default('page') != 'word' %}
-            <section class="cv-section">
+            <section class="cv-section bg-white p-4 mb-4 rounded-3 shadow-sm">
 
                 {% if nom %}
 
                     <h3>Merci {{ nom }} !</h3>
 
-                    <button type="button" class="btn-success" onclick="window.print()">PDF</button>
-                    <a href="{{ path('app_cv_word') }}" class="btn-success">Word</a>
+                    <button type="button" class="btn btn-success rounded-pill px-4" onclick="window.print()">PDF</button>
+                    <a href="{{ path('app_cv_word') }}" class="btn btn-success rounded-pill px-4">Word</a>
 
                 {% else %}
 
@@ -36,15 +35,15 @@
                     <form method="post" action="{{ path('app_cv') }}">
                         <p>
                             <label for="nom">Votre nom</label>
-                            <input type="text" id="nom" name="nom" required>
+                            <input type="text" id="nom" name="nom" class="form-control" required>
                         </p>
 
                         <p>
                             <label for="email">Votre e-mail</label>
-                            <input type="email" id="email" name="email" required>
+                            <input type="email" id="email" name="email" class="form-control" required>
                         </p>
 
-                        <button type="submit" class="btn-success">Valider</button>
+                        <button type="submit" class="btn btn-success rounded-pill px-4">Valider</button>
                     </form>
 
                 {% endif %}
@@ -52,10 +51,10 @@
             </section>
         {% endif %}
 
-        <section class="cv-section">
+        <section class="cv-section bg-white p-4 mb-4 rounded-3 shadow-sm">
             <h3>Formations</h3>
 
-            <table>
+            <table class="table">
                 <tr>
                     <th>Formation</th>
                     <th>Année</th>
@@ -74,10 +73,10 @@
             </table>
         </section>
 
-        <section class="cv-section">
+        <section class="cv-section bg-white p-4 mb-4 rounded-3 shadow-sm">
             <h3>Expériences professionnelles</h3>
 
-            <table>
+            <table class="table">
                 <tr>
                     <th>Expérience</th>
                     <th>Année</th>
@@ -101,10 +100,10 @@
             </table>
         </section>
 
-        <section class="cv-section">
+        <section class="cv-section bg-white p-4 mb-4 rounded-3 shadow-sm">
             <h3>Compétences informatiques</h3>
 
-            <table>
+            <table class="table">
                 <tr>
                     <th>Domaine</th>
                     <th>Compétences</th>
@@ -124,10 +123,10 @@
             </table>
         </section>
 
-        <section class="cv-section">
+        <section class="cv-section bg-white p-4 mb-4 rounded-3 shadow-sm">
             <h3>Qualités personnelles</h3>
 
-            <table>
+            <table class="table">
                 <tr>
                     <th>Qualités</th>
                 </tr>
